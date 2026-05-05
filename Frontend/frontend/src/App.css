@@ -1,0 +1,156 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #162335;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+/* ===== TITLE ===== */
+h1 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: white;
+}
+
+/* ===== MENU BUTTONS ===== */
+.menu {
+  margin-bottom: 20px;
+}
+
+.menu button {
+  margin: 10px;
+  padding: 10px 20px;
+  background: darkblue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.menu button:hover {
+  background: navy;
+}
+
+/* ===== FORM ===== */
+.form {
+  margin: 20px auto;
+  padding: 20px;
+  width: 300px;
+  background: rgb(38, 65, 70);
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.form input {
+  width: 90%;
+  margin: 8px 0;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: darkgreen;
+}
+
+/* ===== TABLE (VIEW BOOKS FIXED) ===== */
+table {
+  margin: auto;
+  border-collapse: collapse;
+  width: 90%;
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  color: black;
+}
+
+/* Header */
+th {
+  background: darkblue;
+  color: white;
+  font-weight: bold;
+}
+
+/* Cells */
+th, td {
+  border: 1px solid #3b2525;
+  padding: 10px;
+}
+
+/* Normal rows */
+td {
+  color: black;
+}
+
+/* Alternate rows */
+tr:nth-child(even) {
+  background: #f5f5f5;
+}
+
+/* Hover effect */
+tr {
+  transition: 0.3s;
+}
+
+tr:hover {
+  background: #2a3544;
+}
+
+/* Hover text fix */
+tr:hover td {
+  color: white;
+}
+
+/* Bold book title */
+td:first-child {
+  font-weight: bold;
+}
+
+/* ===== ACTION BUTTONS ===== */
+td button {
+  padding: 6px 10px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+td button:hover {
+  background: darkred;
+}
+
+/* ===== GENERAL BUTTON EFFECT ===== */
+button {
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* ===== EMPTY MESSAGE ===== */
+p {
+  color: lightgray;
+  font-size: 18px;
+}

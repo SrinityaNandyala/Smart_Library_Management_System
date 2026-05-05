@@ -1,0 +1,16 @@
+# Eclipse
+.metadata/
+
+# Node
+node_modules/
+dist/
+
+# Spring Boot
+target/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
